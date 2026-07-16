@@ -1,0 +1,19 @@
+[project]
+name = "github-commits-mcp"
+version = "0.1.0"
+description = "GitHub 계정의 오늘자 커밋 조회, 로컬 git 작업, GitHub 이슈 생성을 지원하는 MCP 서버 (stdio transport)"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.2.0",
+    "httpx>=0.27.0",
+]
+
+[project.scripts]
+github-commits-mcp = "github_commits_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/github_commits_mcp"]

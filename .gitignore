@@ -1,0 +1,26 @@
+# virtual environments
+.venv/
+venv/
+
+# byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# packaging
+*.egg-info/
+build/
+dist/
+
+# env / secrets
+.env
+.env.*
+
+# logs
+logs/
+*.log
+
+# editor / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
